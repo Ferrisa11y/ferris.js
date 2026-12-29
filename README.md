@@ -36,4 +36,4 @@ A result is ignored if it is not shorter or drops a number.
 If a visitor has the [Ferris extension](https://github.com/StuffzEZ/ferris), it uses your site's button and settings, and can shorten text with AI when you have not supplied your own.
 
 ## Licence
-Code: MIT (`LICENSE`). Fonts: see `licences/`.
+Code: GNU GPLv3 (`LICENSE`). Fonts: see `licences/`.
