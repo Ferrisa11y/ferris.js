@@ -11,7 +11,7 @@ Plain static site + GitHub Pages. `ferris.js` (MIT-licenced single file: website
 ## Directory map
 - `ferris.js`, `check.js` — the deliverables (root, served by Pages).
 - `example.html` (all tags), `example-h2.html` (h2 fallback), `example-options.html` (`data-off` + `data-shorten="off"`) — relative `src="ferris.js"`; keep it that way so they work on Pages.
-- `docs/*.md` — Jekyll pages, `layout: default`. Cross-doc links use **plain relative** links (`shorten`, `../example.html`); only the layout/README use `{{ '...' | relative_url }}`.
+- `docs/*.md` — Jekyll pages, `layout: default`. Most cross-doc links use **plain relative** links (`shorten`, `../example.html`); the layout, README and docs/index use `{{ '...' | relative_url }}`.
 - `PROGRESS.md`, `DECISIONS.md`, this file — update after every meaningful change.
 - `_site/`, `.jekyll-cache/` — gitignored build output.
 
@@ -23,6 +23,6 @@ Plain static site + GitHub Pages. `ferris.js` (MIT-licenced single file: website
 
 ## Gotchas
 - PowerShell: passing `.example-h2.html` in a `-Path` array is parsed as a drive-qualified path — use `.\<name>.html`.
-- `{% relative_link %}` tag does not exist in the local Jekyll build; don't reintroduce it.
+- The relative_link tag does not exist in the local Jekyll build; don't reintroduce it. GitHub Pages renders every .md file as a Jekyll page, so never write literal Liquid tags in markdown docs.
 - Liquid `|` inside a markdown table cell must be escaped `\|` — it breaks the table; prefer plain relative links in docs tables.
 - `check.js` shadow UI host is appended to `<html>`, not `<body>` — DOM probes must check the document element.
