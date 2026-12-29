@@ -1,17 +1,65 @@
 <!doctype html>
+<html lang="en">
+<head>
 <meta charset="utf-8">
-<title>Ferris example</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ferris example — every feature on one page</title>
+<style>
+  body{font:16px/1.6 Verdana,sans-serif;margin:0;background:#fff;color:#222}
+  header{background:#a83c14;color:#fff;padding:16px}
+  main{max-width:640px;margin:0 auto;padding:16px}
+  h1,h2,h3{line-height:1.2}
+  .card{border:1px solid #ccc;border-radius:8px;padding:12px;margin:16px 0}
+  .card h2{margin-top:0}
+  label{display:block}
+  .ad{border:2px dashed #a83c14;padding:8px;margin:16px 0}
+  .spin{display:inline-block;width:20px;height:20px;border:3px solid #a83c14;border-top-color:transparent;border-radius:50%;animation:spin 1s linear infinite;vertical-align:middle}
+  @keyframes spin{to{transform:rotate(1turn)}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Ferris example</h1>
+  <p>Every page tag in one place. Open the Ferris button (bottom right) to try each one.</p>
+</header>
 <main>
-  <section data-ferris-step="Opening times">
+
+  <section class="card" data-ferris-step="Opening times">
     <h2>Opening times</h2>
-    <p data-ferris-short="We close at 5 pm on Fridays.">Please be aware that on every Friday our office will be closing its doors at 5 pm.</p>
-    <p data-ferris-detail>We have kept these hours for several years.</p>
+    <p data-ferris-short="We close at 5 pm on Fridays.">Please be aware that on every Friday our office will be closing its doors at 5 pm. This has been our policy for several years and it applies to all of our counter services, including the post room and the late collection point on the ground floor.</p>
+    <p data-ferris-detail>We have kept these hours for several years. The change came after the 2019 audit.</p>
   </section>
-  <section data-ferris-step="Contact us" data-ferris-next="Read how to contact us, then press Done.">
+
+  <section class="card" data-ferris-step="Contact us" data-ferris-next="Read how to contact us, then press Done.">
     <h2>Contact us</h2>
-    <p>Ask at the front desk.</p>
+    <p>Ask at the front desk, or use the form below.</p>
+    <form>
+      <label>Name <input name="name"></label>
+      <label>Message <textarea name="msg" rows="2"></textarea></label>
+      <button type="submit">Send</button>
+    </form>
+    <p data-ferris-next="Fill the form, then press Send.">Texts inside this form are not shortened by Ferris, even though this one is long enough to qualify: a long sentence that keeps going and going and going so that the word counter is definitely happy with it.</p>
     <button data-ferris-done="You read the whole page.">Done</button>
   </section>
-  <aside data-ferris-extra>Adverts and side notes.</aside>
+
+  <section class="card" data-ferris-step="Plain long text">
+    <h2>Plain long text</h2>
+    <p>This paragraph has no data-ferris-short tag, so the Shorten button offers it to the AI shortener (the extension, or your own if you define one) instead. It is more than 200 characters long, which is the minimum Ferris looks at. It also keeps the number 3 in it, because a result that drops numbers is thrown away automatically. Keep reading: this line makes the paragraph long enough to qualify, and the next line makes it longer still than that.</p>
+    <blockquote>A long quotation, because blockquotes count as text to shorten too. This one keeps going past the two hundred character threshold that Ferris uses, so it is in the list that the shortening pass works on as well.</blockquote>
+    <p><code>Inline code</code> and <pre><code>console.log("long but ignored")</code></pre> skip the Ferris font overrides.</p>
+  </section>
+
+  <section class="card" data-ferris-step="Distractions">
+    <h2>Distractions</h2>
+    <p>This page has a spinning thing <span class="spin" aria-hidden="true"></span>, and a side box below. Turn on <strong>Stop motion</strong> to freeze the spinner, or <strong>Focus view</strong> to hide the side box.</p>
+  </section>
+
+  <aside class="ad" data-ferris-extra>Adverts and side notes. This whole box disappears in Focus view, and so does any <code>&lt;aside&gt;</code> or <code>role="complementary"</code> on your own site.</aside>
+
+  <footer>
+    <h2>Try the rest in the panel</h2>
+    <p>Short reading swaps in the two <code>data-ferris-short</code> texts above. One step at a time shows a "Part 1 of N" bar and only one card at a time. Show what happens next repeats this page's <code>data-ferris-next</code> texts at the top. Presets combine several of those at once. Wider spacing, High contrast, Reading ruler, Overlays, and the font and A− / A+ choices all work on this page. The 5-minute Sprint timer counts down in the bottom bar, and pressing <em>Done</em> celebrates when Celebrate wins is on.</p>
+  </footer>
+
 </main>
 <script src="ferris.js"></script>
