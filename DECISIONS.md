@@ -18,6 +18,12 @@
 - **Rejected:** a raw WCAG-points total (no single official "score" exists; this one maps areas to Ferris controls in the report).
 - **Revisit if:** new Ferris controls appear, or a site asks for weighted config.
 
+## 2026-12-29: docs site runs ferris.js on itself (v0.5.0)
+- **Decision:** `_layouts/default.html` loads `{{ '/ferris.js' | relative_url }}` on every page; the getting-started page carries a live `data-ferris-short` demo and a dogfood note; docs pages get step splitting from the h2 fallback, no per-page tags.
+- **Why:** the docs site is the best possible demo of the library; the script tag in one layout covers the homepage and all docs pages at once, and `relative_url` keeps the font resolution (fonts load relative to the script's URL) correct under the Pages baseurl.
+- **Rejected:** per-page script tags (duplication), `data-ferris-step` on every docs page (the h2 fallback already splits the pages correctly and the docs are reference material, not step-by-step instructions).
+- **Revisit if:** the docs start to have real step-by-step procedures worth tagging.
+
 ## 2026-12-29: no literal Liquid in markdown docs
 - **Decision:** reword AGENTS.md and DECISIONS.md so they never contain literal Liquid tag syntax (the relative_link example in curly braces); version 0.4.0 -> 0.4.1.
 - **Why:** GitHub Pages renders *every* .md file as a Jekyll page, so literal tag syntax in those files broke the Pages build (Unknown tag 'relative_link' in AGENTS.md) even though local `jekyll build` passed (local jekyll doesn't parse those files the same way).
