@@ -1,7 +1,7 @@
 # AGENTS — ferris.js
 
 ## Stack
-Plain static site + GitHub Pages. `ferris.js` (MIT-licenced single file: website script and extension content script), three `.woff2` fonts, Jekyll via `_config.yml`/`_layouts/`/`style.css`. No build step for the library; Jekyll only for the docs site.
+Plain static site + GitHub Pages. `ferris.js` (MIT-licenced single file: website script and extension content script), three `.woff2` fonts, Jekyll via `_config.yml`/`_layouts/`/`style.css`. No build step for the library; Jekyll only for the docs site. The docs site dogfoods ferris.js: `_layouts/default.html` loads `{{ '/ferris.js' | relative_url }}` on every page (fonts resolve relative to the script's URL on the deployed site).
 
 ## Commands
 - `jekyll build` — builds the Pages site into `_site/` (ignore the output; it's gitignored).

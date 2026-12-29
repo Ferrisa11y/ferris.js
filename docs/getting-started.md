@@ -27,7 +27,9 @@ The path must be the folder that also holds the fonts, because the fonts are fou
 
 ## 3. Tag your pages (optional but better)
 
-Without any tags the panel still works — steps fall back to your `<h2>` headings, and shortening falls back to the extension's AI. Tags make each tool land better. The full reference is on the [page tags](page-tags) page. Quick start:
+<p data-ferris-short="No tags needed: the panel works anyway. Steps split at h2 headings, and shortening falls back to the extension's AI. Tags just make each tool land better.">Without any tags the panel still works — steps fall back to your `<h2>` headings, and shortening falls back to the extension's AI. Tags make each tool land better. The full reference is on the [page tags](page-tags) page. Quick start:</p>
+
+This very site runs ferris.js on every page — press the orange button. The step bar at the bottom splits this page at its section headings, and turning on **Short reading** swaps in the shorter wording of that paragraph above. That is the `data-ferris-short` tag working live on the docs.
 
     <section data-ferris-step="Opening times">
       <h2>Opening times</h2>
@@ -50,7 +52,7 @@ All of it on the [script options](script-options) page.
 
 ## 5. Check your pages
 
-Run [check.js](check) from your browser's DevTools console on each page. A score of 85 or more (grade A) means most visitors will need little; every weak area it names has a fix you can make or a Ferris control that lets visitors make it.
+<p data-ferris-short="Run check.js in the DevTools console on each page. 85 or more is grade A; every weak area it names has a fix you can make, or a Ferris control that lets visitors make it.">Run [check.js](check) from your browser's DevTools console on each page. A score of 85 or more (grade A) means most visitors will need little; every weak area it names has a fix you can make or a Ferris control that lets visitors make it. (With **Short reading** on, this very paragraph is what you would have just read instead — the `data-ferris-short` tag in action on this site.)</p>
 
 ## Privacy, to note on your own site
 
