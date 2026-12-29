@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ferris example — script options</title>
+<style>body{font:16px/1.6 Verdana,sans-serif;max-width:640px;margin:0 auto;padding:16px}</style>
+</head>
+<body>
+<main>
+  <h1>Site script options</h1>
+  <p>This page loads ferris.js with both site options set. In the Ferris panel you will see fewer buttons than on <a href="example.html">the full example</a>:</p>
+  <ul>
+    <li><code>data-off="sprint,cheer,contrast,ruler"</code> hides the Sprint timer, Celebrate wins, High contrast and Reading ruler controls. Visitors with the Ferris extension still see and get them.</li>
+    <li><code>data-shorten="off"</code> hides the Shorten and Show original buttons for ordinary visitors, because this page has nothing to shorten without the extension. Visitors with the Ferris extension still get its AI shortening.</li>
+  </ul>
+  <p>Open the panel (bottom right) and check which buttons are missing.</p>
+</main>
+<script src="ferris.js" data-off="sprint,cheer,contrast,ruler" data-shorten="off"></script>
