@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="512" height="512" role="img" aria-label="Ferris logo">
+  <rect width="128" height="128" rx="28" fill="#a83c14"/>
+  <g fill="none" stroke="#f6f4ef" stroke-width="7" stroke-linecap="round">
+    <path d="M34 82L17 87M39 93L25 105M94 82l17 5M89 93l14 12M35 66L24 52M93 66l11-14"/>
+  </g>
+  <g fill="#f6f4ef">
+    <path id="claw" d="M24 55C9 52 7 32 19 22l5 16 9-13c10 12 4 30-9 30z"/>
+    <path d="M104 55c15-3 17-23 5-33l-5 16-9-13c-10 12-4 30 9 30z"/>
+    <ellipse cx="64" cy="76" rx="35" ry="28"/>
+    <circle cx="52" cy="43" r="7"/><circle cx="76" cy="43" r="7"/>
+  </g>
+  <path d="M52 49v6M76 49v6" stroke="#f6f4ef" stroke-width="5"/>
+  <circle cx="52" cy="43" r="3" fill="#17262b"/><circle cx="76" cy="43" r="3" fill="#17262b"/>
+  <g fill="none" stroke="#17262b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M47 70l17 4 17-4M64 74v9l-9 13M64 83l9 13"/>
+  </g>
+  <circle cx="64" cy="62" r="5.5" fill="#17262b"/>
+</svg>
