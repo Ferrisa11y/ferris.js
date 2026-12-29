@@ -7,9 +7,9 @@ Free accessibility tools for any website. Early version (0.3.0), so test it on y
 ## Add it to your website
 Host `ferris.js` and the three `.woff2` files in the same folder, then add this just before `</body>`:
 
-    <script src="https://stuffzez.github.io/ferris.js/ferris.js"></script>
+    <script src="https://ferrisa11y.github.io/ferris.js/ferris.js"></script>
 
-See `example.html`.
+See `[example.html](example.html)`.
 
 ### Page tags (all optional)
 | Tag | What it does |
@@ -33,7 +33,7 @@ Define this before loading `ferris.js`:
 A result is ignored if it is not shorter or drops a number.
 
 ## With the Ferris extension
-If a visitor has the [Ferris extension](https://github.com/StuffzEZ/ferris), it uses your site's button and settings, and can shorten text with AI when you have not supplied your own.
+If a visitor has the [Ferris extension](https://github.com/Ferrisa11y/ferris), it uses your site's button and settings, and can shorten text with AI when you have not supplied your own.
 
 ## Licence
 Code: GNU GPLv3 (`LICENSE`). Fonts: see `licences/`.
