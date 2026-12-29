@@ -9,7 +9,7 @@ permalink: /
 
 **Free accessibility tools for any website.** One file, no build step, no sign-up. Visitors get a floating button that fixes the things that make reading hard — short text, one step at a time, focus view, calm motion, spacing, contrast, fonts, a ruler, an overlay, a sprint timer, and celebrations for finished jobs.
 
-v0.4.0 · early version, so [check your own pages]({{ '/docs/check' | relative_url }}) before relying on them.
+v0.4.1 · early version, so [check your own pages]({{ '/docs/check' | relative_url }}) before relying on them.
 
 | | |
 | --- | --- |

@@ -8,8 +8,8 @@
 
 ## 2026-05-05: links
 - **Decision:** `{{ '...' | relative_url }}` in layout/README; plain relative links (`docs/`, `../example.html`) inside docs markdown.
-- **Why:** `relative_url` is core Liquid and picks up GitHub Pages' auto `baseurl` (`/ferris.js`); `{% relative_link %}` is not in the default local Jekyll build and failed. Plain relative links in docs work both on Pages (files served at their paths) and when browsing the `.md` on GitHub.
-- **Rejected:** `{% relative_link %}` (unknown tag locally, not guaranteed on Pages default build).
+- **Why:** `relative_url` is core Liquid and picks up GitHub Pages' auto `baseurl` (`/ferris.js`); the relative_link tag is not in the default local Jekyll build and failed. Plain relative links in docs work both on Pages (files served at their paths) and when browsing the `.md` on GitHub.
+- **Rejected:** the relative_link tag (unknown tag locally, not guaranteed on Pages default build).
 - **Revisit if:** Pages ever ships a jekyll-liquid-tags default build.
 
 ## 2026-05-05: check.js scoring model
@@ -17,6 +17,12 @@
 - **Why:** weights prioritise what Ferris can fix (contrast, size, spacing); half-marks on unmeasurable keep the score honest without punishing background-image sites; the +5 rewards having the tool present.
 - **Rejected:** a raw WCAG-points total (no single official "score" exists; this one maps areas to Ferris controls in the report).
 - **Revisit if:** new Ferris controls appear, or a site asks for weighted config.
+
+## 2026-12-29: no literal Liquid in markdown docs
+- **Decision:** reword AGENTS.md and DECISIONS.md so they never contain literal Liquid tag syntax (the relative_link example in curly braces); version 0.4.0 -> 0.4.1.
+- **Why:** GitHub Pages renders *every* .md file as a Jekyll page, so literal tag syntax in those files broke the Pages build (Unknown tag 'relative_link' in AGENTS.md) even though local `jekyll build` passed (local jekyll doesn't parse those files the same way).
+- **Rejected:** raw-block wrappers around the example (still ugly in rendered docs) or excluding the files from Jekyll (they should stay readable on Pages).
+- **Revisit if:** docs start needing real Liquid conditionals.
 
 ## 2026-05-05: ferris.js unchanged
 - **Decision:** all new work (examples, docs, check.js) sits alongside `ferris.js`; the library itself was not modified.
